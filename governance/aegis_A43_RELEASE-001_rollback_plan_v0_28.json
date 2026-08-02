@@ -1,0 +1,10 @@
+{
+  "plan_id": "ROLLBACK-A43-RELEASE-001-001",
+  "strategy": "Remove only PUBLISHED_v0.28 staging artifacts; canonical A42 sources and RELEASE_CANDIDATE remain untouched.",
+  "source_overwrite": false,
+  "release_id": "RELEASE-001",
+  "release_version": "0.28",
+  "published_state_preserved_as_audit_record": true,
+  "repository_rollback_required": false,
+  "created_at": "2026-08-02T17:42:00-03:00"
+}

@@ -1,0 +1,13 @@
+{
+  "contract_id": "D-AEG-EDITORPUB-01",
+  "release_id": "RELEASE-001",
+  "release_version": "0.28",
+  "prior_state": "RELEASE_CANDIDATE",
+  "current_state": "PUBLISHED",
+  "publication_approved": true,
+  "publication_completed": true,
+  "sync_allowed": false,
+  "sync_completed": false,
+  "destination": "STAGING_DRIVE_FOLDER_ONLY",
+  "created_at": "2026-08-02T17:42:00-03:00"
+}

@@ -1,0 +1,22 @@
+{
+  "contract_id": "D-AEG-EDITORPUB-01",
+  "release_id": "RELEASE-001",
+  "version": "0.28",
+  "status": "A43_PUBLICATION_QA_PASS",
+  "checks": {
+    "approved_candidate_manifest_hash_match": true,
+    "publication_token_exact": true,
+    "destination_enumerated_in_manifest": true,
+    "public_content_artifact_count": 22,
+    "artifact_checksum_coverage_fraction": 1.0,
+    "hash_mismatch_count": 0,
+    "site_html_page_count": 6,
+    "site_broken_link_count": 0,
+    "source_overwrite_count": 0,
+    "repository_sync_count": 0,
+    "production_deployment_count": 0,
+    "private_source_publication_count": 0,
+    "publication_count": 1
+  },
+  "created_at": "2026-08-02T17:42:00-03:00"
+}

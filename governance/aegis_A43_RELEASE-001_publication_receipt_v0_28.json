@@ -1,0 +1,18 @@
+{
+  "receipt_id": "A43-RELEASE-001-PUBLICATION-RECEIPT-001",
+  "contract_id": "D-AEG-EDITORPUB-01",
+  "release_id": "RELEASE-001",
+  "release_version": "0.28",
+  "authorization_token": "PUBLICAR D-AEG-EDITORPUB-01 RELEASE-001\nMANIFEST_SHA256=d89f9bda4d28ced76dc28022add99ed711b5ed98eb4a17eaedb11d85e481d05f",
+  "approved_candidate_manifest_sha256": "d89f9bda4d28ced76dc28022add99ed711b5ed98eb4a17eaedb11d85e481d05f",
+  "prior_state": "RELEASE_CANDIDATE",
+  "approval_state": "PUBLICATION_APPROVED",
+  "new_state": "PUBLISHED",
+  "destination": "STAGING_DRIVE_FOLDER_ONLY",
+  "public_content_artifact_count": 22,
+  "publication_count": 1,
+  "repository_sync_count": 0,
+  "source_overwrite_count": 0,
+  "result": "A43_RELEASE_001_PUBLICATION_PASS",
+  "created_at": "2026-08-02T17:42:00-03:00"
+}
