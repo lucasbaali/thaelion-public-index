@@ -1,0 +1,282 @@
+{
+  "release_id": "RELEASE-001",
+  "release_version": "0.28",
+  "A42_baseline_sha256": "03da66de2b89b8f2424732d19611a3e6a039f1d11cf3fcf8497ac2591e1bfd6a",
+  "release_scope": {
+    "included": [
+      "published staging site",
+      "public downloads",
+      "publication governance records"
+    ],
+    "excluded": [
+      "repository synchronization",
+      "production deployment",
+      "exact coastline polygon",
+      "political boundaries",
+      "city coordinates",
+      "route geometries"
+    ]
+  },
+  "artifact_inventory": [
+    {
+      "artifact_id": "ATLAS_AEGIS_RELEASE-001_v0_27",
+      "path": "public/downloads/ATLAS_AEGIS_RELEASE-001_v0_27.md",
+      "media_type": "text/markdown",
+      "size": 3598,
+      "sha256": "870f8efda2597408bba71c8134f2f98bc472312a9260580ebe04f916ddb9bfb7",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "MAP-AEG-EXTENT-001_RELEASE-001_v0_27",
+      "path": "public/downloads/MAP-AEG-EXTENT-001_RELEASE-001_v0_27.png",
+      "media_type": "image/png",
+      "size": 50206,
+      "sha256": "4283f06b264fe11dd1df066c43de88ded473350add2f329d86e37fad3b1c263e",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "MAP-AEG-EXTENT-001_RELEASE-001_v0_27",
+      "path": "public/downloads/MAP-AEG-EXTENT-001_RELEASE-001_v0_27.svg",
+      "media_type": "image/svg+xml",
+      "size": 3515,
+      "sha256": "887d03ae49966143a9c8ed079b9f2fad2c1f9fc3461b025018d31dc11c9661be",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "aegis_RELEASE-001_atlas_print_v0_27",
+      "path": "public/downloads/aegis_RELEASE-001_atlas_print_v0_27.pdf",
+      "media_type": "application/pdf",
+      "size": 77653,
+      "sha256": "502d7f71587e57838340f8ece170268188948f57f8e0b8ca1194219c8a597428",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "aegis_RELEASE-001_site_package_v0_27",
+      "path": "public/downloads/aegis_RELEASE-001_site_package_v0_27.zip",
+      "media_type": "application/zip",
+      "size": 110179,
+      "sha256": "f56b39f4b6dea43b4851be856807bc34ec6fee82a88d5fcf58c852c5e98ff8c1",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "aegis_operational_extent_RELEASE-001_v0_27",
+      "path": "public/downloads/aegis_operational_extent_RELEASE-001_v0_27.geojson",
+      "media_type": "application/geo+json",
+      "size": 1232,
+      "sha256": "c99124916605ccbb8a1f2fb6deee8e577991c3ee85ad9f56bf2bc22b4d5da1a0",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "site",
+      "path": "public/site/assets/css/site.css",
+      "media_type": "text/css",
+      "size": 1294,
+      "sha256": "4742380bb3d710f7987f8b5d2a1bcf575f828df5f2d7715f3921afef14db023d",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "aegis-operational-extent",
+      "path": "public/site/assets/data/aegis-operational-extent.geojson",
+      "media_type": "application/geo+json",
+      "size": 1232,
+      "sha256": "c99124916605ccbb8a1f2fb6deee8e577991c3ee85ad9f56bf2bc22b4d5da1a0",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "map",
+      "path": "public/site/assets/js/map.js",
+      "media_type": "application/javascript",
+      "size": 1068,
+      "sha256": "ba5bd512b6765860df917c73fc93a870d7b4dee5a5dcaf4b7233a70a4f207caf",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "aegis-operational-extent",
+      "path": "public/site/assets/maps/aegis-operational-extent.png",
+      "media_type": "image/png",
+      "size": 50206,
+      "sha256": "4283f06b264fe11dd1df066c43de88ded473350add2f329d86e37fad3b1c263e",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "aegis-operational-extent",
+      "path": "public/site/assets/maps/aegis-operational-extent.svg",
+      "media_type": "image/svg+xml",
+      "size": 3515,
+      "sha256": "887d03ae49966143a9c8ed079b9f2fad2c1f9fc3461b025018d31dc11c9661be",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "MAP-AEG-EXTENT-001_card_wide_v0_27",
+      "path": "public/site/assets/thumbs/MAP-AEG-EXTENT-001_card_wide_v0_27.webp",
+      "media_type": "image/webp",
+      "size": 12284,
+      "sha256": "afdf6fe88aa312876ce540b9207454dac5e53c136d4edb12fc2f7ade67e79223",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "MAP-AEG-EXTENT-001_square_optional_v0_27",
+      "path": "public/site/assets/thumbs/MAP-AEG-EXTENT-001_square_optional_v0_27.webp",
+      "media_type": "image/webp",
+      "size": 24584,
+      "sha256": "c71603b970e49abedacf44abe491ee642c83cd9b17468e784fdce92c354892f1",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "MAP-AEG-EXTENT-001_thumb_medium_v0_27",
+      "path": "public/site/assets/thumbs/MAP-AEG-EXTENT-001_thumb_medium_v0_27.webp",
+      "media_type": "image/webp",
+      "size": 14212,
+      "sha256": "678acff2b0359c58d0a31f45553746cd0a071d1a4994d665eaeaed4ef2b4f746",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "MAP-AEG-EXTENT-001_thumb_small_v0_27",
+      "path": "public/site/assets/thumbs/MAP-AEG-EXTENT-001_thumb_small_v0_27.webp",
+      "media_type": "image/webp",
+      "size": 5782,
+      "sha256": "9c268d0b653fe68d5b8ccffef028dba508a6a2556ff40afb361675d739ee91cb",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "geografia",
+      "path": "public/site/geografia.html",
+      "media_type": "text/html",
+      "size": 1777,
+      "sha256": "12dfcfbdb347eec3bedd10f4c2f48568233b32c837aca8a264156c5ba852eb2d",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "governanca",
+      "path": "public/site/governanca.html",
+      "media_type": "text/html",
+      "size": 1972,
+      "sha256": "8e35710e5117a64dddb0af75c54354f7548e615a4fedff03029a25f2db254b5b",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "index",
+      "path": "public/site/index.html",
+      "media_type": "text/html",
+      "size": 1864,
+      "sha256": "f6b9e85f405235d179310dd71a11e4b9dc8ff719339c917191c52ba87c8580d5",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "lore",
+      "path": "public/site/lore.html",
+      "media_type": "text/html",
+      "size": 1520,
+      "sha256": "5763445ff280fbbbf8144d9a031e162e49150b16a7ce90740d11e62da1a2b69b",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "mapa",
+      "path": "public/site/mapa.html",
+      "media_type": "text/html",
+      "size": 1357,
+      "sha256": "b479950462a1117234f344a57cc67a3d59c2ff9274e923cb5ce5f57329113951",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "politica",
+      "path": "public/site/politica.html",
+      "media_type": "text/html",
+      "size": 1643,
+      "sha256": "3975c27fcd572b07f62b957c589e8f353695583e00f271daa60c7016e883aa62",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    },
+    {
+      "artifact_id": "site-manifest",
+      "path": "public/site/site-manifest.json",
+      "media_type": "application/json",
+      "size": 2692,
+      "sha256": "557ca9a1d22d80b624d330dc02dc952d06067f0f155573b7664428052bb4683d",
+      "status": "PUBLISHED",
+      "destination": "STAGING_DRIVE_FOLDER_ONLY"
+    }
+  ],
+  "canonical_claim_coverage": 1.0,
+  "canonical_geometry_coverage": 1.0,
+  "checksums": {
+    "algorithm": "SHA-256",
+    "coverage_fraction": 1.0,
+    "mismatch_count": 0
+  },
+  "destinations": [
+    "STAGING_DRIVE_FOLDER_ONLY"
+  ],
+  "authorized_repositories": [
+    {
+      "repo_id": "REPO-PUBLIC-INDEX",
+      "repository": "lucasbaali/thaelion-public-index",
+      "status": "NOT_SYNCED_REQUIRES_SEPARATE_TOKEN",
+      "visibility": "public"
+    },
+    {
+      "repo_id": "REPO-PRIVATE-DATA",
+      "repository": null,
+      "historical_name": "thaelion-data",
+      "status": "UNRESOLVED_REPOSITORY_TARGET",
+      "visibility": "private_or_local"
+    }
+  ],
+  "branch_and_commit_policy": "RELEASE_BRANCH_AND_DRAFT_PR_AFTER_SYNC_TOKEN_ONLY",
+  "deployment_targets": [
+    "STAGING_DRIVE_FOLDER_ONLY"
+  ],
+  "publication_token": "PUBLICAR D-AEG-EDITORPUB-01 RELEASE-001\nMANIFEST_SHA256=d89f9bda4d28ced76dc28022add99ed711b5ed98eb4a17eaedb11d85e481d05f",
+  "synchronization_token": null,
+  "rollback": {
+    "plan_id": "ROLLBACK-A43-RELEASE-001-001",
+    "strategy": "Remove only PUBLISHED_v0.28 staging artifacts; canonical A42 sources and RELEASE_CANDIDATE remain untouched.",
+    "source_overwrite": false
+  },
+  "known_limitations": [
+    "Exact coastline asset unavailable and not inferred.",
+    "No political boundary geometry.",
+    "No canonical city coordinates.",
+    "No approved route geometry.",
+    "PDF is not validated as PDF/X-4.",
+    "Publication is staging-only; no repository or production deployment."
+  ],
+  "QA_results": {
+    "status": "A43_PUBLICATION_QA_PASS",
+    "artifact_checksum_coverage_fraction": 1.0,
+    "hash_mismatch_count": 0,
+    "broken_link_count": 0,
+    "missing_required_metadata_count": 0,
+    "publication_destination_readback_required": true,
+    "repository_sync_count": 0
+  },
+  "approval_receipts": [
+    "A42-CANONICAL-REVIEW-GENERAL-PASS-RECEIPT-001",
+    "A43-RELEASE-001-BUILD-RECEIPT-001",
+    "A43-RELEASE-001-PUBLICATION-RECEIPT-001"
+  ],
+  "approved_candidate_manifest_sha256": "d89f9bda4d28ced76dc28022add99ed711b5ed98eb4a17eaedb11d85e481d05f",
+  "publication_status": "PUBLISHED",
+  "synchronization_status": "NOT_AUTHORIZED",
+  "created_at": "2026-08-02T17:42:00-03:00"
+}

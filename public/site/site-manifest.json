@@ -1,0 +1,83 @@
+{
+  "release_id": "RELEASE-001",
+  "A42_baseline_sha256": "03da66de2b89b8f2424732d19611a3e6a039f1d11cf3fcf8497ac2591e1bfd6a",
+  "files": [
+    {
+      "path": "assets/css/site.css",
+      "sha256": "4742380bb3d710f7987f8b5d2a1bcf575f828df5f2d7715f3921afef14db023d",
+      "size": 1294
+    },
+    {
+      "path": "assets/data/aegis-operational-extent.geojson",
+      "sha256": "c99124916605ccbb8a1f2fb6deee8e577991c3ee85ad9f56bf2bc22b4d5da1a0",
+      "size": 1232
+    },
+    {
+      "path": "assets/js/map.js",
+      "sha256": "ba5bd512b6765860df917c73fc93a870d7b4dee5a5dcaf4b7233a70a4f207caf",
+      "size": 1068
+    },
+    {
+      "path": "assets/maps/aegis-operational-extent.png",
+      "sha256": "4283f06b264fe11dd1df066c43de88ded473350add2f329d86e37fad3b1c263e",
+      "size": 50206
+    },
+    {
+      "path": "assets/maps/aegis-operational-extent.svg",
+      "sha256": "887d03ae49966143a9c8ed079b9f2fad2c1f9fc3461b025018d31dc11c9661be",
+      "size": 3515
+    },
+    {
+      "path": "assets/thumbs/MAP-AEG-EXTENT-001_card_wide_v0_27.webp",
+      "sha256": "afdf6fe88aa312876ce540b9207454dac5e53c136d4edb12fc2f7ade67e79223",
+      "size": 12284
+    },
+    {
+      "path": "assets/thumbs/MAP-AEG-EXTENT-001_square_optional_v0_27.webp",
+      "sha256": "c71603b970e49abedacf44abe491ee642c83cd9b17468e784fdce92c354892f1",
+      "size": 24584
+    },
+    {
+      "path": "assets/thumbs/MAP-AEG-EXTENT-001_thumb_medium_v0_27.webp",
+      "sha256": "678acff2b0359c58d0a31f45553746cd0a071d1a4994d665eaeaed4ef2b4f746",
+      "size": 14212
+    },
+    {
+      "path": "assets/thumbs/MAP-AEG-EXTENT-001_thumb_small_v0_27.webp",
+      "sha256": "9c268d0b653fe68d5b8ccffef028dba508a6a2556ff40afb361675d739ee91cb",
+      "size": 5782
+    },
+    {
+      "path": "geografia.html",
+      "sha256": "12dfcfbdb347eec3bedd10f4c2f48568233b32c837aca8a264156c5ba852eb2d",
+      "size": 1777
+    },
+    {
+      "path": "governanca.html",
+      "sha256": "8e35710e5117a64dddb0af75c54354f7548e615a4fedff03029a25f2db254b5b",
+      "size": 1972
+    },
+    {
+      "path": "index.html",
+      "sha256": "f6b9e85f405235d179310dd71a11e4b9dc8ff719339c917191c52ba87c8580d5",
+      "size": 1864
+    },
+    {
+      "path": "lore.html",
+      "sha256": "5763445ff280fbbbf8144d9a031e162e49150b16a7ce90740d11e62da1a2b69b",
+      "size": 1520
+    },
+    {
+      "path": "mapa.html",
+      "sha256": "b479950462a1117234f344a57cc67a3d59c2ff9274e923cb5ce5f57329113951",
+      "size": 1357
+    },
+    {
+      "path": "politica.html",
+      "sha256": "3975c27fcd572b07f62b957c589e8f353695583e00f271daa60c7016e883aa62",
+      "size": 1643
+    }
+  ],
+  "forbidden_categories_present": false,
+  "publication_status": "NOT_PUBLISHED"
+}
